@@ -1,0 +1,49 @@
+{
+  "standardUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "slowUser": {
+    "username": "performance_glitch_user",
+    "password": "secret_sauce"
+  },
+  "loginCases": [
+    {
+      "name": "standard_user reaches the product list",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expectedDestination": "products"
+    },
+    {
+      "name": "locked_out_user sees the locked-out error",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedError": "Epic sadface: Sorry, this user has been locked out.",
+      "expectedDestination": "login-error"
+    },
+    {
+      "name": "a wrong password shows the invalid-credentials error",
+      "username": "standard_user",
+      "password": "wrong_password",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service",
+      "expectedDestination": "login-error"
+    },
+    {
+      "name": "visual_user reaches the product list",
+      "username": "visual_user",
+      "password": "secret_sauce",
+      "expectedDestination": "products"
+    }
+  ],
+  "checkout": {
+    "products": [
+      "Sauce Labs Onesie",
+      "Sauce Labs Bike Light"
+    ],
+    "customer": {
+      "firstName": "QA",
+      "lastName": "Tester",
+      "postalCode": "12345"
+    }
+  }
+}
