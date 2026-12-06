@@ -1,0 +1,19 @@
+{
+  "name": "kv-mahesh-qa-assignment",
+  "version": "1.0.0",
+  "description": "Playwright UI tests and a TypeScript CSV record comparison utility for the Dwij AI QA assignment.",
+  "scripts": {
+    "test": "npm run run:comparison && npm run test:ui",
+    "test:ui": "playwright test --config=part-1-ui/playwright.config.ts",
+    "test:ui:report": "playwright show-report part-1-ui/playwright-report",
+    "run:comparison": "tsc --ignoreConfig part-2-data-comparison/compare-records.ts --outDir part-2-data-comparison/dist --module Node16 --moduleResolution Node16 --target ES2022 --types node --esModuleInterop --strict --skipLibCheck && node part-2-data-comparison/dist/compare-records.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,15 @@
+# Dependencies & environment
+node_modules/
+.env
+
+# Part 1 Playwright outputs
+part-1-ui/test-results/
+part-1-ui/playwright-report/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Part 2 build output
+part-2-data-comparison/dist/

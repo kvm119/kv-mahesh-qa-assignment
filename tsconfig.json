@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": [
+    "part-1-ui/**/*.ts",
+    "part-2-data-comparison/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "part-1-ui/test-results",
+    "part-1-ui/playwright-report",
+    "part-2-data-comparison/dist"
+  ]
+}
